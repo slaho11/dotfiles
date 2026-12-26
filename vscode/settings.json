@@ -5,9 +5,13 @@
     "zenMode.restore": false,
 
     // editor - fonts
-    "editor.codeLensFontFamily": "JetBrains Mono",
-    "editor.fontFamily": "JetBrains Mono",
+    "editor.codeLensFontFamily": "JetBrainsMono Nerd Font",
+    "editor.fontFamily": "JetBrainsMono Nerd Font",
     "editor.fontLigatures": true,
+    // "editor.fontFamily": "Fira Code",
+    // "editor.fontLigatures": true,
+    // "terminal.integrated.fontFamily": "Fira Code",
+    "editor.fontSize": 13,
 
     // editor - general
     "editor.bracketPairColorization.enabled": true,
@@ -19,6 +23,7 @@
     "editor.trimAutoWhitespace": true,
     // "editor.guides.bracketPairs": "active",
     // "editor.inlayHints.enabled": "on",
+    "editor.multiCursorModifier": "ctrlCmd",
 
     // files
     "files.autoSave": "afterDelay",
@@ -77,33 +82,21 @@
     },
 
     // terminal
-    "terminal.external.osxExec": "wezterm",
     "terminal.integrated.gpuAcceleration": "on",
     "terminal.integrated.defaultProfile.osx": "zsh",
     "terminal.integrated.fontFamily": "JetBrains Mono",
-    "terminal.integrated.fontSize": 12,
+    "terminal.integrated.fontSize": 13,
     "terminal.integrated.env.osx": {
         "VIRTUAL_ENV_PROMPT": "{project}-{python} "
     },
 
-    // window
-    "window.customTitleBarVisibility": "never",
-    "window.nativeFullScreen": false,
-    "window.newWindowDimensions": "maximized",
-    "window.restoreFullscreen": true,
-
     // workbench
-    "workbench.colorTheme": "Atom One Dark",
+    "workbench.colorTheme": "One Dark Pro Darker",
     "workbench.iconTheme": "vscode-icons",
     "workbench.editor.tabSizing": "shrink",
+    "workbench.activityBar.compact": true,
 
     // languages
-    "[rust]": {
-        "editor.formatOnSave": true,
-        "editor.formatOnSaveMode": "file",
-        "editor.defaultFormatter": "rust-lang.rust-analyzer"
-    },
-
     "[python]": {
         "editor.formatOnSave": true,
         "editor.formatOnSaveMode": "file",
@@ -121,7 +114,7 @@
     "python.analysis.inlayHints.variableTypes": true,
 
     // extensions
-    "extensions.autoUpdate": "onlyEnabledExtensions",
+    "mypy.runUsingActiveInterpreter": true,
 
     "cSpell.language": "en,en-US",
     "cSpell.enabled": true,
@@ -134,5 +127,13 @@
         "editor.tabSize": 2
     },
 
-    "vsicons.dontShowNewVersionMessage": true
+    // Claude Code
+    "claudeCode.preferredLocation": "sidebar",
+    "claudeCode.hideOnboarding": true,
+    "claudeCode.usePythonEnvironment": true,
+    "claudeCode.useCtrlEnterToSend": true,
+    "claudeCode.newLook": true,
+
+    // Hide/disable Microsoft's built-in Copilot features in favour of Claude Code.
+    "chat.disableAIFeatures": true
 }
