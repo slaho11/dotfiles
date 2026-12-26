@@ -1,0 +1,12 @@
+# Allowlist: ignore everything, then explicitly allow
+*
+
+!.gitignore
+!CLAUDE.md
+!LICENSE
+
+!vscode/
+!vscode/settings.json
+
+!wezterm/
+!wezterm/wezterm.lua
